@@ -1,0 +1,36 @@
+.to-doContainer {
+  width: 300px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px dotted grey;
+  border-radius: 20px;
+  text-align: center;
+}
+
+button {
+  margin: 5px 10px;
+}
+
+button:hover {
+  background-color: rgb(217, 217, 227);
+  border-color: black;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin: 15px auto;
+  color: rgb(79, 201, 201);
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px grey;
+}
+
+input {
+  padding: 5px;
+  border-radius: 10px;
+}
